@@ -1,0 +1,36 @@
+
+body{
+    background-color: rgb(233, 231, 226);
+}
+
+#navlink{
+    list-style-type: none;
+  margin: 10px;
+  padding: 10px 10px 10px 10px;
+  display: flex;
+  justify-content: space-evenly;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+h1{
+    text-align: center;
+    color: rgb(68, 68, 68);
+}
+
+h2{
+    color: rgb(68, 68, 68);
+    text-decoration: underline;
+    display: grid;
+}
+#other{
+    list-style-type: none;
+  margin: 10px;
+  padding: 10px 10px 10px 10px;
+  display: flex;
+  justify-content: space-evenly;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: rgb(250, 246, 241);
+}
+
+p{font-family: Arial, Helvetica, sans-serif;
+
+}
