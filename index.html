@@ -1,17 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-    <link rel="stylesheet" href="style.css">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Accessible Design Co</title>
 </head>
 
 <body>
-    <nav>
-        <label for="navlink"></label>
-        <ul  id="navlink">
+    <nav id="links2" role="navigation" aria-label="Main Navigation"> 
+        <ul id="navlink">
             <li><a href="#home">Home</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#about">About</a></li>
@@ -19,32 +17,39 @@
         </ul>
     </nav>
 
-    <h1>Accessible Design Co</h1>
-    <p>This company designs accessible websites for those in need.</p>
-    <h2 id="home">Home</h2>
-    <p>Welcome to Accessible Design Co! We are dedicated to creating websites that are accessible
-to everyone, regardless of their abilities. Our team of experts works tirelessly to ensure that our designs meet the highest standards of accessibility.</p>
-    <h2 id="services">Services</h2>
-    <p>We offer a range of services to help you create an accessible website, including:</p>
-    <ul id="other">
-        <li>Accessibility audits</li>
-        <li>Custom website design</li>
-        <li>Accessibility training</li>
-    </ul>
-    <img src="images.png" alt="An image of a person using a screen reader to navigate a website.">
+    <header> <h1>Accessible Design Co</h1>
+    </header>
+        
+    <section> <p>This company designs accessible websites for those in need.</p>
+        
+        <h2 id="home">Home</h2>
+        <p>Welcome to Accessible Design Co! We are dedicated to creating websites that are accessible to everyone.</p>
+        
+        <h2 id="services">Services</h2>
+        <p>We offer a range of services to help you create an accessible website, including:</p>
+        <ul id="other"> <li>Accessibility audits</li>
+            <li>Custom website design</li>
+            <li>Accessibility training</li>
+        </ul>
 
-    <h2 id="about">About</h2>
-    <p>Accessible Design Co was founded in 2020 with the mission to make the web more inclusive. Our team is passionate about accessibility and is committed to helping our clients create websites that are usable by everyone.</p>
+        <h2 id="about">About</h2>
+        <p>Accessible Design Co was founded in 2020 with the mission to make the web more inclusive.</p>
+    </section>
 
-    <h2 id="contact">Contact</h2>
-    <p>If you would like to learn more about our services or have any questions, please feel free to leave your contact information below:</p>
-    <form>
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name"><br><br>
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email"><br><br>
-        <input type="submit" value="Submit">
-    </form>
+    <aside> <h2 id="contact">Contact</h2>
+        <p>If you would like to learn more, please feel free to leave your contact information below:</p>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="confirmEmail">Confirm Email:</label>
+            <input type="email" id="confirmEmail" name="confirmEmail" required><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </aside>
 </body>
-
 </html>
